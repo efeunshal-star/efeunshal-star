@@ -16,6 +16,12 @@ It examines your drivers, tests your hardware and catches stutters as they happe
 
 [Download](https://github.com/efeunshal-star/pc-checkup/releases/latest/download/pc-checkup.zip) · [See a sample report](https://github.com/efeunshal-star/pc-checkup#readme)
 
+### [DiskGrove](https://github.com/efeunshal-star/diskgrove)
+**See what is filling up your drive.**
+A free disk space analyzer with a treemap and a fast NTFS scan. It tells you what a file is before you delete it. The interface is in Turkish for now.
+
+[Download](https://github.com/efeunshal-star/diskgrove/releases/latest/download/DiskGrove-windows-x64.zip) · [How it works](https://github.com/efeunshal-star/diskgrove#readme)
+
 ---
 
 If one of them helped you, a ⭐ helps other people find it.
